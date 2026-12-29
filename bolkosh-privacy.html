@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — BolKosh: Voice Expense Khata</title>
+  <style>
+    :root {
+      --bg: #f6f7f5;
+      --surface: #ffffff;
+      --ink: #121c1a;
+      --muted: #556662;
+      --accent: #0f766e;
+      --accent-soft: #e6f7f5;
+      --border: #dfe6e3;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e1514;
+        --surface: #16211f;
+        --ink: #ecf3f1;
+        --muted: #9cb0ab;
+        --accent: #2dd4bf;
+        --accent-soft: #133b37;
+        --border: #283a36;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    header {
+      background: linear-gradient(135deg, #0a4f4a, #0f766e);
+      color: #fff;
+      padding: 28px 24px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: 1.65rem;
+      line-height: 1.25;
+    }
+    header p {
+      margin: 0;
+      opacity: 0.9;
+      font-size: 0.95rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 14px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.12rem;
+      color: var(--accent);
+    }
+    p, li {
+      font-size: 0.96rem;
+      margin: 0 0 10px;
+    }
+    p:last-child, ul:last-child { margin-bottom: 0; }
+    ul {
+      padding-left: 20px;
+      margin: 6px 0 0;
+    }
+    li { margin-bottom: 6px; }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.82rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin: 0 6px 6px 0;
+    }
+    a { color: var(--accent); }
+    footer {
+      text-align: center;
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Privacy Policy — BolKosh: Voice Expense Khata</h1>
+      <p>Created by Dr. Bhavik Rana &bull; Effective Date: December 29, 2026</p>
+    </header>
+
+    <section class="card">
+      <h2>Overview</h2>
+      <p>
+        <strong>BolKosh: Voice Expense Khata</strong> is a simple, offline-first personal expense and income
+        tracker designed for Indian users supporting <strong>English</strong>, <strong>Hindi (हिन्दी)</strong>,
+        and <strong>Gujarati (ગુજરાતી)</strong> voice and text entry. Your privacy is important to us: we do not
+        require an account, we do not operate backend servers storing your financial records, and we do not sell
+        your personal data.
+      </p>
+      <div>
+        <span class="badge">No Login Required</span>
+        <span class="badge">Offline-First Local Storage</span>
+        <span class="badge">No SMS / Contacts Access</span>
+        <span class="badge">No Raw Audio Stored</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>1. Data Stored Locally on Your Device</h2>
+      <p>
+        All expense entries, income records, categories, budgets, language preferences, and theme settings you
+        enter are stored <strong>strictly locally on your device</strong> using Android's Room (SQLite) database
+        and SharedPreferences. We have no access to your ledger or financial records.
+      </p>
+      <ul>
+        <li>No account creation, login, email, or phone number is required.</li>
+        <li>The app does <strong>not</strong> request or access your SMS messages, Contacts, Call Logs, Camera, or Location.</li>
+        <li>You may export your data as CSV or clear all transactions directly inside the app at any time.</li>
+        <li>Uninstalling the app or clearing app storage removes all locally stored records.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>2. Microphone &amp; Voice Entry (<code>RECORD_AUDIO</code>)</h2>
+      <p>
+        When you tap the microphone button to add an expense or income by voice, BolKosh requests Android's
+        <code>RECORD_AUDIO</code> permission solely to convert your speech into text in English, Hindi, or Gujarati
+        using your device's built-in <strong>Android SpeechRecognizer</strong> service.
+      </p>
+      <ul>
+        <li>BolKosh does <strong>not</strong> record, save, store, or upload raw audio files to any server controlled by us.</li>
+        <li>Only the resulting text transcript is parsed on-device to suggest the amount, transaction type, and category.</li>
+        <li>Depending on your Android device settings, speech-to-text processing may be handled by Google Speech Services or your device's speech engine under their respective privacy policies.</li>
+        <li>Voice entry is optional; you can deny microphone permission and use text typing at any time.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Third-Party Advertising (Google AdMob)</h2>
+      <p>
+        To keep BolKosh free to use, the app displays banner and occasional interstitial advertisements powered by
+        <strong>Google AdMob</strong> (Google Mobile Ads SDK).
+      </p>
+      <p>
+        Google AdMob and its partners may collect limited technical identifiers and diagnostic information, such as:
+      </p>
+      <ul>
+        <li>Advertising ID (AAID) or device identifiers</li>
+        <li>IP address and approximate region (derived from IP) for ad delivery and fraud prevention</li>
+        <li>App interactions, ad impressions, clicks, and crash/performance diagnostics</li>
+      </ul>
+      <p>
+        We do <strong>not</strong> share your expense entries, income amounts, notes, or voice transcripts with Google AdMob.
+        You can reset or limit your Advertising ID anytime in <strong>Android Settings &rarr; Google &rarr; Ads</strong>.
+        Learn more in <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>
+        and <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">How Google uses information from apps</a>.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>4. Permissions Used</h2>
+      <ul>
+        <li><code>RECORD_AUDIO</code> — Optional; used strictly for voice-to-text expense/income entry.</li>
+        <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code> — Used to load Google AdMob ads and support online speech recognition if selected by your device.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>5. Children's Privacy</h2>
+      <p>
+        BolKosh is a general-purpose personal finance utility and is not directed to children under 13.
+        We do not knowingly collect personal information from children.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>6. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time as new features are introduced. Updates will be reflected
+        on this page with a revised effective date.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>7. Contact Us</h2>
+      <p>
+        If you have any questions or privacy inquiries regarding BolKosh: Voice Expense Khata, please contact:
+      </p>
+      <p>
+        <strong>Developer:</strong> Dr. Bhavik Rana<br />
+        <strong>Email:</strong> <a href="mailto:YOUR_EMAIL@EXAMPLE.COM">YOUR_EMAIL@EXAMPLE.COM</a> <em>(replace with your active support email before publishing)</em>
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 BolKosh: Voice Expense Khata &bull; Created by Dr. Bhavik Rana
+    </footer>
+  </main>
+</body>
+</html>
